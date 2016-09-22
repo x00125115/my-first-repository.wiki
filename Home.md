@@ -19,5 +19,5 @@ All projects will have a different set of ambitions and challenges that they nee
 
 ##  Process to assist you in implementation.
 
-> the lord
+
 
